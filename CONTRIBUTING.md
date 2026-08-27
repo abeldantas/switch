@@ -79,6 +79,17 @@ with `just test -k test_name`.
 Before opening a pull request, run `just check`, `just typecheck` and
 `just test`.
 
+## Commit messages and pull requests
+
+Write the commit subject and PR title as a plain sentence that says what
+changed and why, not a `type(scope):` prefix. Put the ticket key in
+parentheses at the end, for example `... (CHOO-1234)`.
+
+In the body, explain the reasoning and the context a reviewer needs to judge
+the change, then stop. When behavior changes, show it as Before / Now. Leave
+implementation detail to the code and the diff; a reviewer who wants more can
+read them. The aim is a description someone understands in one pass.
+
 ## Contributor License Agreement (required)
 
 Every contributor must agree to a Contributor License Agreement before their
